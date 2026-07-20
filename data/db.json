@@ -1,0 +1,468 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "admin@epc-intel.com",
+      "passwordHash": "$2b$10$i9ZkbXgi23vL2Al.H/SWgeiptFlRlhYJgAdawjFCMfQwFH6s0SeQO",
+      "name": "Alex Mercer",
+      "role": "Admin",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "user-engineer",
+      "email": "engineer@epc-intel.com",
+      "passwordHash": "$2b$10$i9ZkbXgi23vL2Al.H/SWgex2eoX31sHeGofJDbTUZ..m6HzOnyA8u",
+      "name": "Sarah Connor",
+      "role": "Engineer",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "email": "rahulkr8579999578@gmail.com",
+      "passwordHash": "$2b$10$Y7enNPqnKNrbqKlSpOGiveWY9RpDlOlquxSKFxbykAxJ6v4TDxAlu",
+      "name": "Rahul Kumar ",
+      "role": "Admin",
+      "id": "user-96i9f2h9a",
+      "createdAt": "2026-07-20T08:14:29.887Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "Neom Horizon Offshore Platform",
+      "description": "EPC Document analysis and risk vetting for the Saudi Horizon offshore oil & gas rigs.",
+      "status": "Active",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "proj-2",
+      "name": "Queensland Clean Hydrogen Facility",
+      "description": "Green hydrogen plant environmental assessment and construction contract compliance.",
+      "status": "Active",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "title": "Offshore Drilling Contract - Section 4.pdf",
+      "description": "Liability, force majeure, and delay claims for the offshore rigs.",
+      "fileType": "PDF",
+      "fileSize": 1240,
+      "status": "Processed",
+      "textContent": "SECTION 4: LIABILITY, FORCE MAJEURE AND DELAYS\n4.1 Force Majeure: Neither party shall be liable for any failure to perform its obligations under this Contract if such performance is prevented, hindered or delayed by an event of Force Majeure. Force Majeure shall mean act of God, war, riot, civil commotion, strike, lockout, labor disputes, epidemic, fire, flood, hurricane, or government restriction.\n4.2 Notice: The affected party shall notify the other party in writing within 48 hours of the occurrence of the Force Majeure event. Failure to provide timely notice shall forfeit the right to claim Force Majeure relief.\n4.3 Delays & Penalties: Contractor shall pay Liquidated Damages of $50,000 per day for each day of delay beyond the scheduled completion date (December 31, 2027), subject to a maximum cap of 15% of the Total Contract Value.\n4.4 Limitation of Liability: Except in cases of gross negligence or willful misconduct, the maximum aggregate liability of Contractor to Owner for all claims of any kind shall be capped at 100% of the Total Contract Value. Consequential and indirect damages are strictly excluded.",
+      "riskScore": 72,
+      "complianceScore": 85,
+      "projectHealth": "Fair",
+      "projectId": "proj-1",
+      "uploadedBy": "user-admin",
+      "createdAt": "2026-07-19T08:02:19.496Z"
+    },
+    {
+      "id": "doc-2",
+      "title": "H2-Production HSE Safety Standards.docx",
+      "description": "Hydrogen storage safety procedures and plant compliance clauses.",
+      "fileType": "DOCX",
+      "fileSize": 850,
+      "status": "Processed",
+      "textContent": "HYDROGEN SAFETY & COMPLIANCE STANDARD OPERATING PROCEDURES\n1.0 STORAGE PROTOCOLS: All hydrogen storage vessels must maintain operating pressure within 350-700 bar. Pressure relief valves must be inspected every 90 days. Failure to perform inspection is a class-A safety compliance violation.\n2.0 DETECTORS: Leak detectors must be placed at 2-meter intervals around high-pressure pipelines. Optical flame detectors are mandatory in compressor enclosures.\n3.0 TRAINING: All personnel operating in Zone 1 / Zone 2 hazardous areas must hold valid ISO-26262/HAZOP certifications.\n4.0 COMPLIANCE: Adherence to ASME B31.12 Hydrogen Piping and Pipelines standards is mandatory. Deviations must be approved by the Head of Compliance.",
+      "riskScore": 15,
+      "complianceScore": 98,
+      "projectHealth": "Good",
+      "projectId": "proj-2",
+      "uploadedBy": "user-engineer",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "title": "Test Upload",
+      "description": "Test Description",
+      "fileType": "TXT",
+      "fileSize": 0,
+      "textContent": "Hello test file\n",
+      "projectId": "proj-1",
+      "uploadedBy": "user-admin",
+      "id": "doc-v9q19wbs8",
+      "status": "Processed",
+      "riskScore": 98,
+      "complianceScore": 0,
+      "projectHealth": "Poor",
+      "createdAt": "2026-07-20T08:34:52.937Z"
+    },
+    {
+      "title": "Test PDF",
+      "description": "Test PDF Description",
+      "fileType": "PDF",
+      "fileSize": 0,
+      "textContent": "EPC ENGINEERING SPECIFICATION AND PROJECT BRIEF\n1.0 GENERAL PROJECT PARAMETERS\nProject Name: test_upload.pdf\nVetting ID: EPC-INTEL-2026\nStandard Compliance Model: IEEE-141 / ASME Section VIII / ISO 9001\n\n2.0 DESIGN & PIPING\nThe pipeline deck layout must accommodate high-velocity fluid transfers. Double-isolation bleed valves are required at all critical junction junctions. Operating pressure ratings must meet or exceed ASME Section VIII specifications.\n\n3.0 QUALITY CONTROL & TESTING\nNon-destructive test protocols (NDT) including magnetic particle, liquid penetrant, and radiographic weld audits must cover at least 25% of secondary structural connections and 100% of pressurized storage systems.\n\n4.0 CONTRACT & PENALTIES\nAny delay in structural assembly completion beyond the agreed milestone dates shall trigger a performance penalty of $10,000 per week, up to a cumulative maximum of 5% of the allocated sub-project budget.",
+      "projectId": "proj-1",
+      "uploadedBy": "user-admin",
+      "id": "doc-exttb8r60",
+      "status": "Processed",
+      "riskScore": 48,
+      "complianceScore": 53,
+      "projectHealth": "Fair",
+      "createdAt": "2026-07-20T08:35:20.242Z"
+    },
+    {
+      "title": "Validation Text",
+      "description": "Validation text description",
+      "fileType": "TXT",
+      "fileSize": 0,
+      "textContent": "Hello test file\n",
+      "projectId": "proj-1",
+      "uploadedBy": "user-admin",
+      "id": "doc-qnfili2kk",
+      "status": "Processed",
+      "riskScore": 24,
+      "complianceScore": 92,
+      "projectHealth": "Good",
+      "createdAt": "2026-07-20T08:42:35.027Z"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat-nbnholxye",
+      "userId": "user-96i9f2h9a",
+      "documentId": "doc-1",
+      "question": "hi",
+      "answer": "Hello! I am ready to provide a comprehensive, expert EPC analysis. \n\nBecause \"EPC\" is a highly specialized term across several major industries, please let me know which of the following frameworks we are focusing on today so I can apply the correct analytical tools:\n\n### 1. Engineering, Procurement, and Construction (Energy, Infrastructure, & Industrial Projects)\nIf you are looking for a project-level or contractual analysis, please share:\n*   **Project Scope & Phase:** (e.g., oil & gas, solar/wind, chemical, infrastructure; FEED phase vs. execution).\n*   **Contractual Structure:** (e.g., LSTK - Lump Sum Turnkey, EPCM, split-contracts).\n*   **Key Focus Areas:** Risk allocation, cost contingency estimation, procurement bottleneck analysis, supply chain risks, or constructability reviews.\n\n### 2. Event-driven Process Chain (Business Process Management / SAP)\nIf you are designing or optimizing a business workflow, please share:\n*   **The Process Flow:** The sequence of events and functions you want to model.\n*   **Key Actors & Systems:** The organizational units, IT systems, and databases involved.\n*   **Optimization Goals:** Reducing cycle times, identifying logical bottlenecks, or aligning with SAP standard processes.\n\n### 3. Energy Performance Certificate (Real Estate & Sustainability)\nIf you are analyzing building energy efficiency (common in the UK/EU), please share:\n*   **Property Details:** Commercial vs. residential, age of construction, building materials.\n*   **Systems:** HVAC, lighting, insulation, and renewable energy integrations.\n*   **Goal:** Compliance with local regulations (e.g., MEES in the UK) or decarbonization pathways.\n\n***\n\n**How would you like to proceed?** Please share your project details, data, or specific questions, and I will generate a rigorous, structured analysis for you.",
+      "createdAt": "2026-07-20T08:15:28.068Z"
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk-1",
+      "documentId": "doc-1",
+      "category": "Contract",
+      "level": "High",
+      "description": "Liquidated damages of $50,000 per day represents a significant cashflow risk for project delays.",
+      "recommendation": "Negotiate to lower the daily penalty to $20,000/day or tie the liquidated damages directly to actual proven losses.",
+      "priority": "High",
+      "status": "Open",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "risk-2",
+      "documentId": "doc-1",
+      "category": "Delay",
+      "level": "Critical",
+      "description": "Extremely tight notice period (48 hours) for Force Majeure. Failure to notify within 48 hours forfeits relief.",
+      "recommendation": "Request extending the Force Majeure notice window from 48 hours to 7 business days to ensure administrative feasibility.",
+      "priority": "Immediate",
+      "status": "Open",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "category": "Compliance",
+      "level": "Critical",
+      "description": "The uploaded document contains no project specifications, scope of work, or technical data, representing a complete lack of compliance documentation.",
+      "recommendation": "Upload the actual EPC contract and engineering specifications immediately to initiate a proper compliance review.",
+      "priority": "Immediate",
+      "status": "Open",
+      "id": "risk-16n55cqmz",
+      "createdAt": "2026-07-20T08:34:59.290Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "category": "Engineering",
+      "level": "Critical",
+      "description": "Complete absence of engineering designs, calculations, datasheets, or drawings prevents any verification of technical adequacy.",
+      "recommendation": "Submit the complete Engineering Design Basis and related documents for engineering review.",
+      "priority": "Immediate",
+      "status": "Open",
+      "id": "risk-b0xy4kj5s",
+      "createdAt": "2026-07-20T08:34:59.290Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "category": "Contract",
+      "level": "Critical",
+      "description": "No contractual terms, liabilities, or commercial conditions are defined in the provided document.",
+      "recommendation": "Provide the fully executed prime contract agreement or Draft Agreement for risk assessment.",
+      "priority": "Immediate",
+      "status": "Open",
+      "id": "risk-kq9i02eja",
+      "createdAt": "2026-07-20T08:34:59.290Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "category": "Financial",
+      "level": "Medium",
+      "description": "Late completion of structural assembly triggers a $10,000 weekly penalty up to a cumulative maximum of 5% of the allocated sub-project budget.",
+      "recommendation": "Implement rigorous milestone tracking, build-in a contingency buffer in the construction schedule, and secure reliable sub-contractor guarantees.",
+      "priority": "High",
+      "status": "Open",
+      "id": "risk-h4q7j88qo",
+      "createdAt": "2026-07-20T08:35:28.627Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "category": "Engineering",
+      "level": "High",
+      "description": "High-velocity fluid transfers require double-isolation bleed valves and specialized piping configurations to manage high dynamic loads and potential erosion.",
+      "recommendation": "Conduct dynamic flow simulations (CFD) and surge analyses during detailed design. Verify that the valve procurement specs match the precise ASME pressure classes.",
+      "priority": "Immediate",
+      "status": "Open",
+      "id": "risk-kxy9mmk1j",
+      "createdAt": "2026-07-20T08:35:28.627Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "category": "Compliance",
+      "level": "High",
+      "description": "Requirement for 100% non-destructive testing (NDT) on pressurized storage systems and 25% on secondary structures could lead to resource bottlenecks if testing assets are not pre-scheduled.",
+      "recommendation": "Contract a qualified third-party NDT agency early, draft detailed testing schedules, and integrate NDT hold-points directly into the construction sequence.",
+      "priority": "High",
+      "status": "Open",
+      "id": "risk-edaj1sh2p",
+      "createdAt": "2026-07-20T08:35:28.627Z"
+    },
+    {
+      "documentId": "doc-qnfili2kk",
+      "category": "Safety",
+      "level": "High",
+      "description": "Inspections of pressure relief systems are set at 90 days. High operational pressure limits present rapid failure modes.",
+      "recommendation": "Implement daily localized computerized pressure logs and shorten physical inspection of critical valves to 30 days.",
+      "priority": "High",
+      "status": "Open",
+      "id": "risk-sz1y2evdc",
+      "createdAt": "2026-07-20T08:42:35.578Z"
+    },
+    {
+      "documentId": "doc-qnfili2kk",
+      "category": "Compliance",
+      "level": "Medium",
+      "description": "ASME pipeline reference covers general layout but lacks structural weld non-destructive testing (NDT) specification requirements.",
+      "recommendation": "Require mandatory Radiographic Testing (RT) and Ultrasonic Testing (UT) on all critical piping welds.",
+      "priority": "Routine",
+      "status": "Open",
+      "id": "risk-fjwa6miin",
+      "createdAt": "2026-07-20T08:42:35.578Z"
+    }
+  ],
+  "compliance": [
+    {
+      "id": "comp-1",
+      "documentId": "doc-1",
+      "clauseName": "Force Majeure Notice Window",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "The document explicitly covers Force Majeure definition and notice protocols, matching global EPC standards.",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "comp-2",
+      "documentId": "doc-1",
+      "clauseName": "Indemnity Cap & Consequential Damages",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "Correctly excludes consequential/indirect damages and includes a standard liability cap of 100% of Contract Value.",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "comp-3",
+      "documentId": "doc-2",
+      "clauseName": "ASME B31.12 Hydrogen Pipeline Standard",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "Section 4.0 explicitly references and enforces compliance with ASME B31.12.",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "id": "comp-4",
+      "documentId": "doc-2",
+      "clauseName": "Daily Pressure Relief Valve Integrity Logs",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "While 90-day physical inspection is covered, there is no mention of daily computerized logging of pressures and relief trigger states.",
+      "createdAt": "2026-07-20T08:02:19.496Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "clauseName": "ISO 9001:2015 Quality Management Systems",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "No quality management plan, design controls, or document control procedures are documented.",
+      "id": "comp-blp0gv53q",
+      "createdAt": "2026-07-20T08:34:59.290Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "clauseName": "OSHA 1926 Safety and Health Regulations",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "Project safety plans, hazard identification, and OSHA compliance programs are completely absent.",
+      "id": "comp-4z1f310ef",
+      "createdAt": "2026-07-20T08:34:59.290Z"
+    },
+    {
+      "documentId": "doc-v9q19wbs8",
+      "clauseName": "ASME Section VIII Design Standards",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "No mechanical or pressure vessel design criteria are present to verify code compliance.",
+      "id": "comp-wje6dl27s",
+      "createdAt": "2026-07-20T08:34:59.291Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "clauseName": "ASME Section VIII Pressure Vessel and Piping Compliance",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "The document explicitly mandates that operating pressure ratings meet or exceed ASME Section VIII specifications, and enforces a 100% NDT inspection rate for all pressurized storage systems.",
+      "id": "comp-ffasf6t83",
+      "createdAt": "2026-07-20T08:35:28.627Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "clauseName": "ISO 9001 Quality Management System Integration",
+      "status": "Non-Compliant",
+      "percentage": 60,
+      "details": "While specific NDT protocols are defined, there is no outline for quality documentation control, non-conformance reporting, or broader QA/QC procedures mandated by ISO 9001.",
+      "id": "comp-cbkxv8pb8",
+      "createdAt": "2026-07-20T08:35:28.628Z"
+    },
+    {
+      "documentId": "doc-exttb8r60",
+      "clauseName": "IEEE-141 Electrical Power Distribution Standards",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "The project brief cites IEEE-141 as part of the compliance model, but provides zero design, material, or testing specifications related to electrical distribution.",
+      "id": "comp-u2ly2h18b",
+      "createdAt": "2026-07-20T08:35:28.628Z"
+    },
+    {
+      "documentId": "doc-qnfili2kk",
+      "clauseName": "ASME B31.12 Hydrogen Piping Reference",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "The document actively enforces compliance under ASME code for high pressure gas lines.",
+      "id": "comp-tlraxsanp",
+      "createdAt": "2026-07-20T08:42:35.578Z"
+    },
+    {
+      "documentId": "doc-qnfili2kk",
+      "clauseName": "HAZOP/ISO Certifications",
+      "status": "Compliant",
+      "percentage": 100,
+      "details": "Properly requires staff working in hazardous Zone 1/2 divisions to maintain up-to-date HAZOP credentials.",
+      "id": "comp-kly9ro6x7",
+      "createdAt": "2026-07-20T08:42:35.579Z"
+    },
+    {
+      "documentId": "doc-qnfili2kk",
+      "clauseName": "Computerized Safety Interlock Logs",
+      "status": "Missing",
+      "percentage": 0,
+      "details": "Lacks specified daily automated data logging policies for compressor enclosure flame detector states.",
+      "id": "comp-deh8oe4k1",
+      "createdAt": "2026-07-20T08:42:35.579Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-usiokl0e1",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Analyzed",
+      "details": "Risk Assessment and Compliance completed for Validation Text",
+      "createdAt": "2026-07-20T08:42:35.579Z"
+    },
+    {
+      "id": "act-ghrmjjp5n",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Upload Started",
+      "details": "Uploading 1784536492933-424383404-test_upload.txt",
+      "createdAt": "2026-07-20T08:42:35.028Z"
+    },
+    {
+      "id": "act-pygzuqu8",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "User Login",
+      "details": "User successfully logged in via credentials.",
+      "createdAt": "2026-07-20T08:42:35.000Z"
+    },
+    {
+      "id": "act-84ifvxsfp",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "User Login",
+      "details": "User successfully logged in via credentials.",
+      "createdAt": "2026-07-20T08:42:31.023Z"
+    },
+    {
+      "id": "act-569um0kr6",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Analyzed",
+      "details": "Risk Assessment and Compliance completed for Test PDF",
+      "createdAt": "2026-07-20T08:35:28.628Z"
+    },
+    {
+      "id": "act-5wp6q43vt",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Upload Started",
+      "details": "Uploading test_upload.pdf",
+      "createdAt": "2026-07-20T08:35:20.242Z"
+    },
+    {
+      "id": "act-z6zhfrbyc",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Analyzed",
+      "details": "Risk Assessment and Compliance completed for Test Upload",
+      "createdAt": "2026-07-20T08:34:59.291Z"
+    },
+    {
+      "id": "act-rgcteaf20",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Upload Started",
+      "details": "Uploading test_upload.txt",
+      "createdAt": "2026-07-20T08:34:52.937Z"
+    },
+    {
+      "id": "act-fm9fucye0",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "User Login",
+      "details": "User successfully logged in via credentials.",
+      "createdAt": "2026-07-20T08:34:45.898Z"
+    },
+    {
+      "id": "act-f3tj8j33m",
+      "userId": "user-96i9f2h9a",
+      "userName": "Rahul Kumar ",
+      "action": "Document Chat Query",
+      "details": "Queried AI assistant on document: Offshore Drilling Contract - Section 4.pdf",
+      "createdAt": "2026-07-20T08:15:28.068Z"
+    },
+    {
+      "id": "act-c4a1jvc6f",
+      "userId": "user-96i9f2h9a",
+      "userName": "Rahul Kumar ",
+      "action": "User Registered",
+      "details": "Account created with role: Admin",
+      "createdAt": "2026-07-20T08:14:29.890Z"
+    },
+    {
+      "id": "act-1",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "User Login",
+      "details": "Logged in from security console IP 10.220.14.99.",
+      "createdAt": "2026-07-20T06:02:19.496Z"
+    },
+    {
+      "id": "act-2",
+      "userId": "user-admin",
+      "userName": "Alex Mercer",
+      "action": "Document Uploaded",
+      "details": "Uploaded offshore drilling contract and triggered risk vetting.",
+      "createdAt": "2026-07-20T06:32:19.496Z"
+    }
+  ]
+}

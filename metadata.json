@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered EPC Document Intelligence Platform",
+  "description": "Enterprise AI platform used by Engineering Procurement Construction (EPC) companies to manage project documents, analyze compliance, detect risks, and chat with files using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
